@@ -44,3 +44,7 @@ Pour ajouter une leçon, complétez la liste dans `src/data/lessons.ts`. Les tes
 ## Technologies
 
 React, TypeScript, Vite et Vitest. [marked](https://marked.js.org) convertit le Markdown et [DOMPurify](https://github.com/cure53/DOMPurify) retire le code dangereux avant l'affichage.
+
+## Licence
+
+[MIT](LICENSE)
