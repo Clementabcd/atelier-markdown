@@ -2,6 +2,8 @@
 
 Une application web en français pour comprendre le Markdown, s'entraîner et créer ses propres fichiers `.md`.
 
+**Essayer le site : https://atelier-markdown.vercel.app**
+
 ## Ce qu'elle contient
 
 - **Introduction** : ce qu'est le Markdown, une comparaison avec Word et le texte brut, et son intérêt pour les agents IA
